@@ -1,0 +1,40 @@
+/* Portfolio entry for the Folio workspace */
+.folio-row{box-shadow:inset 3px 0 #e4c381;background:linear-gradient(90deg,#a5e4c412,transparent)}
+.folio-row .profile-row__num,.folio-row .profile-row__arrow{color:#f7d28e}
+.profile-card .profile-row__meta,.profile-card .mini-stat__label{color:#b3c4bc}
+.folio-row b{color:#b9efd2;font-weight:500}
+.folio-row b::before{content:"";display:inline-block;width:6px;height:6px;background:#86e9b9;box-shadow:0 0 10px #86e9b979;border-radius:50%;margin-right:7px;vertical-align:2px}
+#folio{scroll-margin-top:75px}
+#folio .showcase__title{line-height:1.4;font-weight:600;letter-spacing:.015em}
+#folio .showcase__foot{justify-content:flex-start;column-gap:24px}
+#folio .btn{padding:12px 20px}
+.folio-art{background:radial-gradient(ellipse at 52% 54%,#1d6756 0,#0e4038 47%,#092b27 93%);color:#f9f9ed;isolation:isolate;padding:48px 0 78px;box-shadow:0 16px 44px -18px #062e2659}
+.folio-art::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#a3f5cb3b .65px,transparent 1px) 0 0/14px 14px;mask-image:linear-gradient(30deg,transparent,#000 45%,transparent)}
+.folio-brand,.folio-issue{position:absolute;top:24px;left:6%;line-height:1}
+.folio-brand{font:600 26px/1 Georgia,serif;letter-spacing:-1.3px}
+.folio-issue{left:auto;right:6%;font:11px/26px var(--font-mono);letter-spacing:1.3px;color:#bfdfd1}
+.folio-art img{mask-image:linear-gradient(90deg,transparent,#000 8% 92%,transparent)}
+.folio-strip{position:absolute;left:6%;right:6%;bottom:6%;padding:15px 0 0;display:flex;gap:8px;align-items:center;justify-content:space-between;color:#d7e9df;font-size:12px;border-top:1px solid #b6d5c645}
+.folio-strip strong{font:500 19px var(--font-mono);color:#ffdf97;letter-spacing:-.5px}
+.folio-strip small{font-size:11px}
+@media(max-width:1060px){
+ .folio-strip strong{font-size:16px}
+ .folio-strip{font-size:11px}
+}
+@media(max-width:900px){
+ .folio-art{padding-block:42px 68px}
+ .folio-art img{max-height:315px;object-fit:contain}
+}
+@media(max-width:500px){
+ .folio-brand{font-size:23px}
+ .folio-brand,.folio-issue{top:18px}
+ .folio-issue{font-size:10px}
+ .folio-strip strong{font-size:14px}
+ #folio .showcase__foot{column-gap:15px}
+ #folio .showcase__link{font-size:.79rem}
+ #folio .btn{padding:10px 14px;font-size:.8rem}
+}
+@media(max-width:375px){
+ .folio-strip>span:last-child{display:none}
+}
+

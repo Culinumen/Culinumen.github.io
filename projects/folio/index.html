@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio 年报核验 | 刘问鼎</title>
+<meta name="description" content="在公开年报原表上复核金额、单位和物理页码，比较模型抽取记录与规则基线。支持本地 PDF、预测 JSON 和 CSV 导出。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="desk.css">
+<script defer src="samples.js"></script>
+<script defer src="score.js"></script>
+<script defer src="desk.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="back" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M4 15v5h16v-5M12 3v12M6 9l6-6 6 6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12M6 9l6 6 6-6"/></symbol>
+<symbol id="pass" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5m-10 4h6m-6 4h4"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M4 16 16 4l4 4L8 20H4zM13 7l4 4"/></symbol>
+<symbol id="table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 10v10"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 3v.2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</svg>
+<header><div class="wrap top">
+<a class="brand" href="./index.html"><img src="mark.svg" alt="" width="31" height="31">Folio</a>
+<nav aria-label="功能"><a href="#review">原文核验</a><a href="#scores">批量评测</a><a href="#method">方法与源码</a></nav>
+<a class="home" href="../../index.html#folio"><svg><use href="#back"/></svg>刘问鼎的主页</a>
+</div></header>
+<main>
+<section class="mantle"><div class="wrap cover"><div>
+<div class="eyebrow">FINANCIAL REPORTS &nbsp; / &nbsp; <span id="stamp">2024 — 2025</span></div>
+<h1>企业公告智能解析与大模型自动评测系统</h1>
+<p id="lead">从一项金额回到原表，核对年度、单位与证据页。</p>
+</div><img src="atlas.svg" alt=""></div></section>
+<div class="wrap">
+<div id="tools" class="tools"></div>
+<div id="view"></div>
+<noscript>请启用 JavaScript 以使用核验和评分功能。</noscript>
+<footer><span>Folio &nbsp; / &nbsp; 刘问鼎</span><a href="#method">数据说明与本地运行</a><a href="folio-kit.zip" download><svg><use href="#save"/></svg>下载源码</a></footer>
+</div>
+</main>
+<dialog id="modal" aria-labelledby="dlgTitle"><div id="body"></div></dialog>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+</body></html>

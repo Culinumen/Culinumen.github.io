@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500" fill="none">
+<defs>
+ <linearGradient id="jade" x2="1" y2="1"><stop stop-color="#b8ffda" stop-opacity=".52"/><stop offset=".52" stop-color="#4ba992" stop-opacity=".29"/><stop offset="1" stop-color="#8beed4" stop-opacity=".73"/></linearGradient>
+ <linearGradient id="ivory" x2=".84" y2="1"><stop stop-color="#fffef2"/><stop offset=".58" stop-color="#e6efdf"/><stop offset="1" stop-color="#b5d7c6"/></linearGradient>
+ <linearGradient id="foot"><stop stop-color="#468876"/><stop offset=".48" stop-color="#acdec9"/><stop offset=".49" stop-color="#497c6b"/><stop offset="1" stop-color="#d3f4d7"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#60f9bd" stop-opacity=".3"/><stop offset="1" stop-color="#58c7a8" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0 64 32M64 0 0 32" stroke="#abdecf" stroke-opacity=".11" stroke-width=".8"/><circle r="2" fill="#99ecd4" opacity=".35"/></pattern>
+ <pattern id="cells" width="49" height="18" patternUnits="userSpaceOnUse"><path d="M0 0 H49 V18" stroke="#397261" stroke-width=".9" opacity=".75"/><path d="M8 9h26m2 0h4" stroke="#416e64" stroke-width="2" opacity=".38"/></pattern>
+ <g id="layer" transform="matrix(.91 .43 -.91 .49 370 36)">
+  <rect x="1" y="5" width="320" height="265" rx="9" fill="#0c4238" stroke="#67baa1"/>
+  <rect width="320" height="265" rx="9" fill="url(#jade)" stroke="#a1f3d6" stroke-width="1.3"/>
+  <path d="M0 42h320M0 100h320M0 158h320M0 215h320M75 0v265M165 0v265M245 0v265" stroke="#b2ffe9" opacity=".35"/>
+  <g stroke="#afffe8"><path d="M20 205l45-30 26 6 25-36 40-8 30-49 49 3 65-61" stroke-width="3"/><path d="M8 238h295" stroke-width="2"/></g>
+ </g>
+ <path id="plus" d="M-7 0H7M0-7V7" stroke="#adead3" stroke-width="1.3"/>
+ <filter id="bloom" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<ellipse cx="407" cy="252" rx="388" ry="246" fill="url(#aura)"/>
+<rect width="800" height="500" fill="url(#mesh)"/>
+<g stroke="#9eeac5" stroke-dasharray="4 7" opacity=".57"><path d="M137 162v169M423 290v177M651 172v195M370 36v-32M119 177 71 202v99l95 51m472-189 81 43v80l-53 30M28 335l197-99M493 456l226-117"/></g>
+<g opacity=".7"><use xlink:href="#plus" x="71" y="203"/><use xlink:href="#plus" x="717" y="338"/><use xlink:href="#plus" x="422" y="467"/><use xlink:href="#plus" x="215" y="88"/><use xlink:href="#plus" x="644" y="109"/></g>
+<use xlink:href="#layer" y="132" opacity=".64"/>
+<use xlink:href="#layer" y="91"/>
+<use xlink:href="#layer" y="55"/>
+<g transform="matrix(.91 .43 -.91 .49 370 36)">
+ <rect x="7" y="7" width="320" height="265" rx="9" fill="#011f19" opacity=".54"/>
+ <rect x="4" y="4" width="320" height="265" rx="9" fill="url(#foot)" stroke="#b9dfc8"/>
+ <rect width="320" height="265" rx="9" fill="url(#ivory)" stroke="#fcfff6" stroke-width="2"/>
+ <path d="M21 24h32m-32 6h49m-49 6h26" stroke="#1e5a49" stroke-width="3"/>
+ <text x="21" y="70" fill="#113e35" font-family="Georgia,serif" font-size="27" font-weight="bold">FY 2025</text>
+ <path d="M22 81h125M22 87h102M22 93h82" stroke="#579182" stroke-width="2.2"/>
+ <g fill="#458677"><rect x="179" y="73" width="13" height="20"/><rect x="200" y="62" width="13" height="31"/><rect x="221" y="65" width="13" height="28"/><rect x="242" y="50" width="13" height="43"/><rect x="263" y="40" width="13" height="53"/><rect x="284" y="27" width="13" height="66" fill="#205d4d"/></g>
+ <path d="M20 111h278" stroke="#276656" stroke-width="4"/>
+ <rect x="23" y="118" width="271" height="112" fill="url(#cells)"/>
+ <rect x="20" y="143" width="278" height="21" fill="#f5d070" stroke="#c99433"/>
+ <path d="M30 154h34m6 0h24m120 0h22m8 0h43" stroke="#6e5b32" stroke-width="2.7"/>
+ <rect x="98" y="139" width="111" height="29" fill="#ffebb3" stroke="#8d5c17" stroke-width="1.6"/>
+ <text x="107" y="159" fill="#633d0b" font-size="14.6" font-family="Consolas,monospace" font-weight="bold">456,451,731</text>
+ <path d="M24 239h271" stroke="#34776a" stroke-width="1.5"/><path d="M24 249h46m202 0h22" stroke="#61978a" stroke-width="3"/>
+</g>
+<g stroke="#f7dc99"><path d="M511 240l114 57h133" stroke-width="1.8"/><circle cx="511" cy="240" r="9" fill="#fff3b7" filter="url(#bloom)"/><circle cx="511" cy="240" r="5" fill="#ffe297"/><circle cx="511" cy="240" r="10"/><circle cx="758" cy="297" r="3" fill="#fff1ba"/></g>
+<text x="646" y="286" font-size="15" fill="#ffe29a" letter-spacing="1.4" font-family="Consolas,monospace">P.09 / 05</text>
+</svg>

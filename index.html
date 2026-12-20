@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>刘问鼎 · 能源、政策与数据研究</title>
-<meta name="description" content="个人作品集：交互式 Gaussian-KAN 的解析初始化与锂离子电池容量保持率预测；新能源汽车消费政策评估与福利核算。">
+<title>刘问鼎 · AI 应用与数据研究</title>
+<meta name="description" content="刘问鼎的个人作品集。在线体验 Folio 企业公告智能解析与大模型自动评测系统，查看电池容量预测和新能源汽车消费政策研究。">
 <meta name="author" content="刘问鼎">
 <meta property="og:type" content="website">
-<meta property="og:title" content="刘问鼎 · 能源、政策与数据研究">
-<meta property="og:description" content="两个研究项目：电池容量预测中的估计流程比较，与新能源汽车消费政策的效应识别和福利核算。">
+<meta property="og:title" content="刘问鼎 · AI 应用与数据研究">
+<meta property="og:description" content="试用 Folio 年报核验台，查看电池容量预测与新能源汽车消费政策研究。">
 <meta property="og:locale" content="zh_CN">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/v2.css">
+<link rel="stylesheet" href="assets/css/folio.css">
 <script>
   /* 在首次绘制前确定主题，避免闪烁 */
   (function () {
@@ -86,30 +87,29 @@
 
           <h1 class="hero__title">
             刘问鼎
-            <span class="hero__title-en">Energy · Policy · Data</span>
+            <span class="hero__title-en">AI · Data · Research</span>
           </h1>
 
           <p class="hero__lede">
-            用<em>计量识别</em>与<em>可解释模型</em>，回答能源与政策里的实际问题。
+            关注<em>大模型评测</em>、电池健康预测与新能源政策。
           </p>
 
           <p class="hero__sub">
-            两个项目，一条共同的方法线索：先把数据口径做实，再用受控的比较或反事实的设计，
-            把「变化」归因到能够被解释的来源上——并且诚实地标出结论的边界。
+            在我做的 Folio 里，30 份年报中的 150 个数字都能追溯到原表。选中一笔营业收入，就能看到它来自哪一页、用什么单位，以及模型有没有读对。
           </p>
 
           <div class="hero__actions">
-            <a class="btn" href="#work">
-              查看项目
+            <a class="btn" href="projects/folio/index.html">
+              体验年报核验台
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
             </a>
-            <a class="btn btn--ghost" href="#contact">邮件联系</a>
+            <a class="btn btn--ghost" href="#work">查看全部项目</a>
           </div>
 
           <div class="hero__meta">
+            <span>大模型评测</span>
             <span>可解释机器学习</span>
             <span>面板计量与政策评估</span>
-            <span>交互式数据系统</span>
           </div>
         </div>
 
@@ -118,9 +118,18 @@
             <div class="monogram" aria-hidden="true">LWD</div>
             <div>
               <div class="profile-card__name">刘问鼎</div>
-              <div class="profile-card__role">Research · Data · Policy</div>
+              <div class="profile-card__role">AI · Data · Research</div>
             </div>
           </div>
+
+          <a class="profile-row folio-row" href="projects/folio/index.html">
+            <span class="profile-row__num">AI</span>
+            <span>
+              <span class="profile-row__title">Folio · 企业公告智能解析与大模型自动评测</span>
+              <span class="profile-row__meta"><b>在线体验</b> · 支持导入自己的年报 PDF</span>
+            </span>
+            <svg class="profile-row__arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 13 10-10M4 3h9v9"/></svg>
+          </a>
 
           <a class="profile-row" href="projects/gaussian-kan.html">
             <span class="profile-row__num">01</span>
@@ -150,8 +159,8 @@
               <div class="mini-stat__label">车型面板</div>
             </div>
             <div class="mini-stat">
-              <div class="mini-stat__value">2<small>个</small></div>
-              <div class="mini-stat__label">完整项目</div>
+              <div class="mini-stat__value">30<small>份</small></div>
+              <div class="mini-stat__label">公开年报</div>
             </div>
           </div>
         </aside>
@@ -222,13 +231,38 @@
       <div class="section-head reveal">
         <div>
           <div class="kicker">Selected work / 精选项目</div>
-          <h2 class="h2">两种问题结构，同一套证据标准</h2>
+          <h2 class="h2">从年报原表到模型预测</h2>
         </div>
         <p class="section-head__note">
-          一篇方法取向的论文，一个政策取向的研究系统。前者关心「估计流程本身如何改变预测」，
-          后者关心「财政成本换来的减排与用户收益是否对得上」。
+          一个可以亲手核验的 AI 应用、一篇关于电池容量预测的论文，以及一套新能源汽车消费政策评估系统。
         </p>
       </div>
+
+      <article class="showcase showcase--flip reveal" id="folio">
+        <a class="showcase__media folio-art" href="projects/folio/index.html" aria-label="打开 Folio，查看美的集团 2025 年营业收入原表">
+          <span class="folio-brand">Folio</span><span class="folio-issue">000333 &nbsp; / &nbsp; FY 2025</span>
+          <img src="projects/folio/atlas.svg" width="800" height="500" alt="财报原文、结构化数据和核验结果的分层插图">
+          <span class="folio-strip"><span>美的集团 · 营业收入</span><strong>456,451,731 <small>千元</small></strong><span>第 9 页 ↗</span></span>
+        </a>
+        <div class="showcase__body">
+          <div class="showcase__index">Folio &nbsp; / &nbsp; AI 应用 · 在线体验</div>
+          <a class="showcase__title" href="projects/folio/index.html">企业公告智能解析与<br>大模型自动评测系统</a>
+          <p class="showcase__en">Annual Report Extraction &amp; LLM Evaluation</p>
+          <p class="showcase__desc">
+            金额被拆到两行时，程序还读得出来吗？打开阳光电源年报，看看规则漏掉的那笔净利润。你可以对照高亮原文补录，再查看修订前后的差异。也可以导入自己的 PDF 或模型输出，逐项核对并导出结果。
+          </p>
+          <div class="showcase__metrics">
+            <div class="sc-metric"><div class="sc-metric__value">15</div><div class="sc-metric__label">上市公司</div></div>
+            <div class="sc-metric"><div class="sc-metric__value">30</div><div class="sc-metric__label">年度报告</div></div>
+            <div class="sc-metric"><div class="sc-metric__value">150</div><div class="sc-metric__label">可核验字段</div></div>
+          </div>
+          <div class="showcase__foot">
+            <a class="btn" href="projects/folio/index.html">打开核验台 ↗</a>
+            <a class="showcase__link" href="projects/folio/index.html#case">查看漏抽案例 →</a>
+            <a class="showcase__link" href="projects/folio/index.html#scores">批量评测 →</a>
+          </div>
+        </div>
+      </article>
 
       <!-- 项目一 -->
       <article class="showcase reveal" data-accent="indigo" data-spotlight>
@@ -599,6 +633,7 @@
         <div class="skills__label">编程</div>
         <div class="skills__row">
           <span class="chip">Python</span>
+          <span class="chip">SQLite</span>
           <span class="chip">PyTorch</span>
           <span class="chip">NumPy</span>
           <span class="chip">pandas</span>
@@ -610,6 +645,7 @@
 
         <div class="skills__label">方法</div>
         <div class="skills__row">
+          <span class="chip">大模型结构化抽取与评测</span>
           <span class="chip">双向固定效应</span>
           <span class="chip">双重差分</span>
           <span class="chip">事件研究</span>
@@ -644,13 +680,10 @@
 
         <div class="about__body">
           <p>
-            我做的两类工作看起来不同，其实相通：一类预测电池的容量保持率，一类评估新能源汽车的消费政策。
-            前者要回答「同一个模型、同一份数据，换一种估计流程值不值」，后者要回答「财政支出换来的减排和
-            用户节约是否对得上」。两者都要求先把数据口径对齐，再选择与问题匹配的证据强度。
+            我喜欢从一个具体的疑问开始。年报上写着「千元」，模型有没有把它当成「元」？同一组电池数据，换一种估计方法，预测会更准吗？一笔购车补贴，到底换来了多少减排和用户节约？
           </p>
           <p>
-            我倾向于把结论写清楚边界：哪些是显著结果，哪些只是方向；平均改善之外有没有局部退化；
-            一个条件最优解，在域外是否依然可靠。项目里的每张图、每个系数，都尽量能追溯到具体的样本口径与参数设定。
+            我把核对这些问题的过程也放进了作品里。你可以从一条结果回到年报原表，在电池数据集之间比较误差，也可以查看政策评估用到的假设。
           </p>
         </div>
       </div>
