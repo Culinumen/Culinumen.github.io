@@ -1,275 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>刘问鼎 · AI 应用与数据研究</title>
-<meta name="description" content="刘问鼎的个人作品集。在线体验 Folio 企业公告智能解析与大模型自动评测系统，查看电池容量预测和新能源汽车消费政策研究。">
-<meta name="author" content="刘问鼎">
-<meta property="og:type" content="website">
-<meta property="og:title" content="刘问鼎 · AI 应用与数据研究">
-<meta property="og:description" content="试用 Folio 年报核验台，查看电池容量预测与新能源汽车消费政策研究。">
-<meta property="og:locale" content="zh_CN">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/v2.css">
-<link rel="stylesheet" href="assets/css/folio.css">
-<script>
-  /* 在首次绘制前确定主题，避免闪烁 */
-  (function () {
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刘问鼎 · AI 应用与数据研究</title>
+  <meta name="description" content="刘问鼎的个人作品集。体验 Folio 年报核验台，查看电池容量预测和新能源汽车政策评估项目。">
+  <meta name="author" content="刘问鼎">
+  <meta property="og:title" content="刘问鼎 · AI 应用与数据研究">
+  <meta property="og:description" content="关注大模型评测、电池健康预测与新能源汽车政策。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="icon" href="assets/img/w.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script>
     try {
-      var saved = localStorage.getItem('theme');
-      var system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      document.documentElement.dataset.theme = saved || system;
-      document.documentElement.classList.add('js');
-    } catch (e) { /* 忽略隐私模式下的存储异常 */ }
-  })();
-</script>
+      const saved = localStorage.getItem('theme')
+      document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')
+    } catch {}
+  </script>
+  <noscript><style>.switch,.foot button,#themeToggle,#navToggle,#copyEmail{display:none!important}</style></noscript>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/portfolio.js" defer></script>
+  <script src="assets/js/surface.js" defer></script>
 </head>
 <body>
-
-<a class="skip-link" href="#main">跳到主要内容</a>
-<div class="progress" aria-hidden="true"></div>
-
-<header class="site-header" id="siteHeader">
-  <div class="site-header__inner">
-    <a class="brand" href="index.html" aria-label="返回首页">
-      <span class="brand__mark" aria-hidden="true">
-        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
-          <path d="M6 1v10M1 6h10M2.5 2.5l7 7M9.5 2.5l-7 7"/>
-        </svg>
-      </span>
-      <span>刘问鼎</span>
-      <span class="brand__en">Portfolio</span>
-    </a>
-
-    <div class="site-header__right">
-      <nav class="nav" id="primaryNav" aria-label="主导航">
-        <a href="#work">项目</a>
-        <a href="#approach">方法</a>
-        <a href="#skills">技能</a>
-        <a href="#about">关于</a>
-        <a href="#contact">联系</a>
-      </nav>
-
-      <button class="theme-toggle" type="button" id="themeToggle" aria-label="切换深色 / 浅色主题">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7Z"/>
-        </svg>
+<a href="#main" class="skip">跳到主要内容</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1.2 6M4 4v6h6"/></symbol>
+  <symbol id="move" viewBox="0 0 24 24"><path d="M8.5 8.5c-4.3.4-7 2.9-7 5.6 0 3.6 4.8 6.2 10.5 6.2s10.5-2.6 10.5-6.2c0-2.7-2.7-5.2-7-5.6M12 3v13M8.5 12.5 12 16l3.5-3.5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 1"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></symbol>
+</svg>
+<header id="siteHeader">
+  <div class="shell top">
+    <a href="#main" class="brand" aria-label="刘问鼎 · 首页"><img src="assets/img/w.svg" width="39" height="35" alt="">Wending Liu</a>
+    <nav aria-label="主导航" id="primaryNav">
+      <a href="#main" aria-current="location">首页</a>
+      <a href="#work">精选项目</a>
+      <a href="#approach">方法与技能</a>
+      <a href="#about">关于我</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" aria-label="切换深浅主题" title="切换深浅主题">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3M12 20v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 13.1A9.1 9.1 0 0 1 10.9 3 9.1 9.1 0 1 0 21 13.1Z"/></svg>
       </button>
-
-      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="reach" href="#contact"><svg class="i i-mail" aria-hidden="true"><use href="#mail"/></svg> 联系我</a>
+      <button id="navToggle" aria-label="展开导航" aria-controls="primaryNav" aria-expanded="false"><span></span><span></span></button>
     </div>
   </div>
 </header>
-
 <main id="main">
-
-  <!-- ====================================================================
-       HERO
-       ==================================================================== -->
-  <section class="hero">
-    <div class="aurora" aria-hidden="true"><b></b><b></b><b></b></div>
-
-    <div class="container">
-      <div class="hero__grid">
-
-        <div class="hero__text">
-          <div class="hero__kicker">
-            <span>Portfolio · 2026</span>
-            <span class="pill"><span class="pill__dot"></span>开放交流与合作</span>
-          </div>
-
-          <h1 class="hero__title">
-            刘问鼎
-            <span class="hero__title-en">AI · Data · Research</span>
-          </h1>
-
-          <p class="hero__lede">
-            关注<em>大模型评测</em>、电池健康预测与新能源政策。
-          </p>
-
-          <p class="hero__sub">
-            在我做的 Folio 里，30 份年报中的 150 个数字都能追溯到原表。选中一笔营业收入，就能看到它来自哪一页、用什么单位，以及模型有没有读对。
-          </p>
-
-          <div class="hero__actions">
-            <a class="btn" href="projects/folio/index.html">
-              体验年报核验台
-              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-            <a class="btn btn--ghost" href="#work">查看全部项目</a>
-          </div>
-
-          <div class="hero__meta">
-            <span>大模型评测</span>
-            <span>可解释机器学习</span>
-            <span>面板计量与政策评估</span>
-          </div>
-        </div>
-
-        <aside class="profile-card" data-spotlight aria-label="项目索引">
-          <div class="profile-card__top">
-            <div class="monogram" aria-hidden="true">LWD</div>
-            <div>
-              <div class="profile-card__name">刘问鼎</div>
-              <div class="profile-card__role">AI · Data · Research</div>
-            </div>
-          </div>
-
-          <a class="profile-row folio-row" href="projects/folio/index.html">
-            <span class="profile-row__num">AI</span>
-            <span>
-              <span class="profile-row__title">Folio · 企业公告智能解析与大模型自动评测</span>
-              <span class="profile-row__meta"><b>在线体验</b> · 支持导入自己的年报 PDF</span>
-            </span>
-            <svg class="profile-row__arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 13 10-10M4 3h9v9"/></svg>
-          </a>
-
-          <a class="profile-row" href="projects/gaussian-kan.html">
-            <span class="profile-row__num">01</span>
-            <span>
-              <span class="profile-row__title">交互式 Gaussian-KAN 的解析初始化与分离估计</span>
-              <span class="profile-row__meta">学术论文（投递中）· 3 个电池数据集</span>
-            </span>
-            <svg class="profile-row__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-          </a>
-
-          <a class="profile-row" href="projects/nev-policy.html">
-            <span class="profile-row__num">02</span>
-            <span>
-              <span class="profile-row__title">新能源汽车消费政策评估与福利核算</span>
-              <span class="profile-row__meta">研究项目 + Web 系统 · 2021—2024 面板</span>
-            </span>
-            <svg class="profile-row__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-          </a>
-
-          <div class="profile-card__foot">
-            <div class="mini-stat">
-              <div class="mini-stat__value">3<small>个</small></div>
-              <div class="mini-stat__label">电池数据集</div>
-            </div>
-            <div class="mini-stat">
-              <div class="mini-stat__value">48<small>个月</small></div>
-              <div class="mini-stat__label">车型面板</div>
-            </div>
-            <div class="mini-stat">
-              <div class="mini-stat__value">30<small>份</small></div>
-              <div class="mini-stat__label">公开年报</div>
-            </div>
-          </div>
-        </aside>
-
+  <section class="shell hero" aria-labelledby="name">
+    <div class="intro">
+      <div class="status">
+        <span><i></i>开放交流与合作</span><span class="edition">PORTFOLIO &nbsp;/&nbsp; 2026</span>
+      </div>
+      <h1 id="name">刘问鼎<span class="period"></span></h1>
+      <p class="discipline">AI 应用开发<span>/</span>数据分析<span>/</span>统计建模</p>
+      <p class="bio">我开发了 Folio，用来核对 AI 从年报中提取的数据。<br>我也用统计模型预测电池容量，评估新能源汽车政策。</p>
+      <div class="links">
+        <a class="button primary" href="#work">查看项目 <svg class="i i-down" aria-hidden="true"><use href="#down"/></svg></a>
+        <a class="button secondary" href="projects/folio/index.html">体验 Folio <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </div>
+    <figure class="sculpture" aria-label="可交互的参数曲面">
+      <div class="art">
+        <svg class="plot" viewBox="0 0 660 440" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width=".8">
+            <path stroke-dasharray="3 5" d="M31 226h605M337 19v398"/>
+            <ellipse cx="333" cy="218" rx="327" ry="109" transform="rotate(-24 333 218)"/>
+            <circle cx="337" cy="220" r="202" stroke-dasharray="2 6"/>
+            <path class="ticks" d="M54 63h14m-7-7v14m531 301h14m-7-7v14M65 355h10m-5-5v10M583 48h10m-5-5v10M327 226h20m-10-10v20"/>
+          </g>
+          <g fill="currentColor" class="nodes"><circle cx="337" cy="18" r="2.6"/><circle cx="632" cy="85" r="3.1"/><circle cx="56" cy="367" r="3.1"/></g>
+        </svg>
+        <div class="model">
+          <img class="still" fetchpriority="low" src="assets/img/trefoil.webp" alt="蓝色三叶结的参数曲面" width="1380" height="920">
+          <canvas id="surface" width="1380" height="920" role="img"></canvas>
+        </div>
+      </div>
+      <figcaption>
+        <div class="legend"><span class="figure-id">FIG. 01</span><output>三叶结</output></div>
+        <div class="turn"><button data-step="-1" aria-label="上一幅曲面"><svg class="i i-arrow" aria-hidden="true"><use href="#arrow"/></svg></button><button data-step="0" title="复位" aria-label="复位"><svg class="i i-reset" aria-hidden="true"><use href="#reset"/></svg></button><button data-step="1" aria-label="下一幅曲面"><svg class="i i-arrow" aria-hidden="true"><use href="#arrow"/></svg></button></div>
+        <span class="drag"><svg class="i i-move" aria-hidden="true"><use href="#move"/></svg> 拖动旋转</span>
+      </figcaption>
+    </figure>
   </section>
 
-  <!-- ====================================================================
-       MARQUEE
-       ==================================================================== -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span class="marquee__item">Gaussian-KAN</span>
-      <span class="marquee__item">变量投影</span>
-      <span class="marquee__item">双向固定效应</span>
-      <span class="marquee__item">反事实模拟</span>
-      <span class="marquee__item">福利核算</span>
-      <span class="marquee__item">电池健康预测</span>
-      <span class="marquee__item">可解释机器学习</span>
-      <span class="marquee__item">面板数据</span>
-      <span class="marquee__item">政策评估</span>
-      <span class="marquee__item">数据可视化</span>
-      <span class="marquee__item">Gaussian-KAN</span>
-      <span class="marquee__item">变量投影</span>
-      <span class="marquee__item">双向固定效应</span>
-      <span class="marquee__item">反事实模拟</span>
-      <span class="marquee__item">福利核算</span>
-      <span class="marquee__item">电池健康预测</span>
-      <span class="marquee__item">可解释机器学习</span>
-      <span class="marquee__item">面板数据</span>
-      <span class="marquee__item">政策评估</span>
-      <span class="marquee__item">数据可视化</span>
-    </div>
-  </div>
-
-  <!-- ====================================================================
-       数字带
-       ==================================================================== -->
-  <section class="stats-band" aria-label="关键数字">
-    <div class="container">
-      <div class="stats-band__grid">
-        <div class="stat-block">
-          <div class="stat-block__value"><span data-count="661">661</span></div>
-          <div class="stat-block__label">受控比较的模型参数</div>
-        </div>
-        <div class="stat-block">
-          <div class="stat-block__value"><span data-count="23">23</span><small>块</small></div>
-          <div class="stat-block__label">NASA + SDU 测试电池</div>
-        </div>
-        <div class="stat-block">
-          <div class="stat-block__value"><span data-count="48">48</span><small>个月</small></div>
-          <div class="stat-block__label">车型—月份面板跨度</div>
-        </div>
-        <div class="stat-block">
-          <div class="stat-block__value"><span data-count="2122.98" data-decimals="2">2122.98</span><small>亿元</small></div>
-          <div class="stat-block__label">四年购置税减免成本（基准情景）</div>
-        </div>
+  <section class="shell section" id="work" aria-labelledby="works-title">
+    <div class="heading">
+      <h2 id="works-title">精选项目 <small>Selected Work</small></h2>
+      <div class="switch" role="group" aria-label="项目布局">
+        <button aria-pressed="true" data-layout="gallery" aria-label="网格视图" title="网格视图"><svg viewBox="0 0 20 20" fill="currentColor" stroke="none"><rect x="2" y="2" width="6.5" height="6.5" rx="1.2"/><rect x="11.5" y="2" width="6.5" height="6.5" rx="1.2"/><rect x="2" y="11.5" width="6.5" height="6.5" rx="1.2"/><rect x="11.5" y="11.5" width="6.5" height="6.5" rx="1.2"/></svg></button>
+        <button aria-pressed="false" data-layout="list" aria-label="列表视图" title="列表视图"><svg viewBox="0 0 20 20"><path d="M7 4h11M7 10h11M7 16h11M2 4h.7M2 10h.7M2 16h.7"/></svg></button>
       </div>
     </div>
-  </section>
-
-  <!-- ====================================================================
-       项目
-       ==================================================================== -->
-  <section class="section" id="work">
-    <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <div class="kicker">Selected work / 精选项目</div>
-          <h2 class="h2">从年报原表到模型预测</h2>
+    <div class="projects">
+      <article id="folio">
+        <a class="cover" href="projects/folio/index.html" aria-label="打开Folio 年报核验台"><img width="1200" height="750" src="assets/img/folio-study.svg" alt=""></a>
+        <div class="piece">
+          <div class="meta"><span>01</span>AI 应用</div>
+          <h3><a href="projects/folio/index.html">Folio 年报核验台 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>把 30 份年报中的 150 个财务字段连回原表，核对大模型有没有读错金额、单位或页码。</p>
         </div>
-        <p class="section-head__note">
-          一个可以亲手核验的 AI 应用、一篇关于电池容量预测的论文，以及一套新能源汽车消费政策评估系统。
-        </p>
-      </div>
-
-      <article class="showcase showcase--flip reveal" id="folio">
-        <a class="showcase__media folio-art" href="projects/folio/index.html" aria-label="打开 Folio，查看美的集团 2025 年营业收入原表">
-          <span class="folio-brand">Folio</span><span class="folio-issue">000333 &nbsp; / &nbsp; FY 2025</span>
-          <img src="projects/folio/atlas.svg" width="800" height="500" alt="财报原文、结构化数据和核验结果的分层插图">
-          <span class="folio-strip"><span>美的集团 · 营业收入</span><strong>456,451,731 <small>千元</small></strong><span>第 9 页 ↗</span></span>
-        </a>
-        <div class="showcase__body">
-          <div class="showcase__index">Folio &nbsp; / &nbsp; AI 应用 · 在线体验</div>
-          <a class="showcase__title" href="projects/folio/index.html">企业公告智能解析与<br>大模型自动评测系统</a>
-          <p class="showcase__en">Annual Report Extraction &amp; LLM Evaluation</p>
-          <p class="showcase__desc">
-            金额被拆到两行时，程序还读得出来吗？打开阳光电源年报，看看规则漏掉的那笔净利润。你可以对照高亮原文补录，再查看修订前后的差异。也可以导入自己的 PDF 或模型输出，逐项核对并导出结果。
-          </p>
-          <div class="showcase__metrics">
-            <div class="sc-metric"><div class="sc-metric__value">15</div><div class="sc-metric__label">上市公司</div></div>
-            <div class="sc-metric"><div class="sc-metric__value">30</div><div class="sc-metric__label">年度报告</div></div>
-            <div class="sc-metric"><div class="sc-metric__value">150</div><div class="sc-metric__label">可核验字段</div></div>
-          </div>
-          <div class="showcase__foot">
-            <a class="btn" href="projects/folio/index.html">打开核验台 ↗</a>
-            <a class="showcase__link" href="projects/folio/index.html#case">查看漏抽案例 →</a>
-            <a class="showcase__link" href="projects/folio/index.html#scores">批量评测 →</a>
-          </div>
+        <div class="foot">
+          <button aria-label="速览Folio 年报核验台" class="peek" data-dialog="folio-preview" aria-haspopup="dialog"><svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg> 项目速览</button>
+          <a href="projects/folio/index.html#case">漏抽案例 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
         </div>
+        <dialog aria-labelledby="folio-title" id="folio-preview">
+          <div class="dialog-top"><span>01　/　AI 应用</span><button aria-label="关闭速览" data-close><svg class="i i-close" aria-hidden="true"><use href="#close"/></svg></button></div>
+          <div class="sheet">
+            <a class="visual" href="projects/folio/index.html#case"><div class="case-crop"><img loading="lazy" class="case-img" src="projects/folio/evidence/300274-2024-8.png" alt="阳光电源年报第 8 页原表节选"></div><span>阳光电源 · 2024 年报第 8 页　核对跨行金额 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></span></a>
+            <div class="excerpt">
+              <h3 id="folio-title">企业公告智能解析与大模型自动评测系统</h3>
+              <p>你可以导入一份中文年报，在浏览器本地提取 5 项财务指标。也可以上传模型输出，按字段查看异常。阳光电源的年报把一笔利润分成两行，规则因此漏掉了它。打开案例，试着对照原文补录。</p>
+              <dl class="metrics"><div><dt>上市公司</dt><dd>15 家</dd></div><div><dt>年度报告</dt><dd>30 份</dd></div><div><dt>可核验字段</dt><dd>150 项</dd></div></dl>
+              <div class="links"><a class="button primary" href="projects/folio/index.html">打开核验台 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a><a href="projects/folio/index.html#scores">批量评测 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a></div>
+            </div>
+          </div>
+        </dialog>
       </article>
-
-      <!-- 项目一 -->
-      <article class="showcase reveal" data-accent="indigo" data-spotlight>
-        <div class="showcase__media math-visual" data-spotlight>
-          <span class="showcase__badge">Fig. 01 · Manuscript</span>
-
-          <div class="math-visual__stage">
+      <article id="cell">
+        <a class="cover" href="projects/gaussian-kan.html" aria-label="打开锂电池容量预测"><img width="1200" height="750" src="assets/img/cell-study.svg" alt=""></a>
+        <div class="piece">
+          <div class="meta"><span>02</span>机器学习</div>
+          <h3><a href="projects/gaussian-kan.html">锂电池容量预测 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>固定模型和数据，比较三种训练方法，逐一检查 23 块测试电池的预测误差。</p>
+        </div>
+        <div class="foot">
+          <button aria-label="速览锂电池容量预测" class="peek" data-dialog="cell-preview" aria-haspopup="dialog"><svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg> 项目速览</button>
+          <a href="projects/gaussian-kan.html#results">实验结果 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <dialog aria-labelledby="cell-title" id="cell-preview">
+          <div class="dialog-top"><span>02　/　机器学习</span><button aria-label="关闭速览" data-close><svg class="i i-close" aria-hidden="true"><use href="#close"/></svg></button></div>
+          <div class="sheet">
+            <div class="visual math-visual"><div class="math-visual__stage">
             <div class="math-visual__aura" aria-hidden="true"></div>
 
             <svg class="math-svg" viewBox="0 0 880 560" role="img" aria-label="数学风格的容量保持率曲线与估计公式示意">
@@ -350,53 +221,30 @@
             </label>
           </div>
         </div>
-
-        <div class="showcase__body">
-          <div class="showcase__index">01 — 学术论文</div>
-          <a class="showcase__title" href="projects/gaussian-kan.html">交互式 Gaussian-KAN 的解析初始化与分离估计</a>
-          <p class="showcase__en">Analytic Initialization &amp; Separable Estimation for Interactive Gaussian-KAN</p>
-          <p class="showcase__desc">
-            在固定 661 参数函数上，比较联合训练、一次解析初始化与持续条件求解三条估计路径。
-            预测目标是电池未来容量保持率，输入特征完全一致——改变的只有估计流程本身。
-          </p>
-
-          <div class="showcase__metrics">
-            <div class="sc-metric">
-              <div class="sc-metric__value">0.033003</div>
-              <div class="sc-metric__label">NASA 测试 RMSE</div>
-            </div>
-            <div class="sc-metric">
-              <div class="sc-metric__value">−41.58%</div>
-              <div class="sc-metric__label">相对 JOINT</div>
-            </div>
-            <div class="sc-metric">
-              <div class="sc-metric__value">−51.2%</div>
-              <div class="sc-metric__label">Oxford 开发分数</div>
+            <div class="excerpt">
+              <h3 id="cell-title">交互式 Gaussian-KAN 的解析初始化与分离估计</h3>
+              <p>用电池的电压、电流和温度曲线预测容量保持率。固定模型结构和输入特征，对比联合训练、单次解析初始化与持续分离估计。在 NASA 的 4 块测试电池上，持续分离估计的平均误差比联合训练低 41.58%。</p>
+              <dl class="metrics"><div><dt>模型参数</dt><dd>661</dd></div><div><dt>测试 RMSE</dt><dd>0.033003</dd></div><div><dt>误差降幅</dt><dd>41.58%</dd></div></dl>
+              <div class="links"><a class="button primary" href="projects/gaussian-kan.html">阅读研究 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a><a href="projects/gaussian-kan.html#method">研究方法 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a></div>
             </div>
           </div>
-
-          <div class="showcase__foot">
-            <div class="tags">
-              <span class="tag">Gaussian-KAN</span>
-              <span class="tag">变量投影</span>
-              <span class="tag">PyTorch</span>
-              <span class="tag">电池健康</span>
-            </div>
-            <a class="showcase__link" href="projects/gaussian-kan.html">
-              查看项目
-              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-          </div>
-        </div>
+        </dialog>
       </article>
-
-      <!-- 项目二 -->
-      <article class="showcase showcase--flip reveal" data-spotlight>
-        <div class="showcase__media car-visual" data-spotlight>
-          <span class="showcase__badge">Fig. 02 · Research</span>
-          <a class="showcase__demo-link" href="demo/forecast.html">系统演示 →</a>
-
-          <div class="car-visual__stage">
+      <article id="mobility">
+        <a class="cover" href="projects/nev-policy.html" aria-label="打开新能源车消费政策评估"><img width="1200" height="750" src="assets/img/mobility-study.svg" alt=""></a>
+        <div class="piece">
+          <div class="meta"><span>03</span>政策研究</div>
+          <h3><a href="projects/nev-policy.html">新能源车消费政策评估 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>用 48 个月的车型数据分析购车补贴和税收优惠的影响，估算财政投入、减排量与车主节约。</p>
+        </div>
+        <div class="foot">
+          <button aria-label="速览新能源车消费政策评估" class="peek" data-dialog="mobility-preview" aria-haspopup="dialog"><svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg> 项目速览</button>
+          <a href="demo/forecast.html">销量预测 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <dialog aria-labelledby="mobility-title" id="mobility-preview">
+          <div class="dialog-top"><span>03　/　政策研究</span><button aria-label="关闭速览" data-close><svg class="i i-close" aria-hidden="true"><use href="#close"/></svg></button></div>
+          <div class="sheet">
+            <div class="visual car-visual"><div class="car-visual__stage">
             <svg class="car-svg" viewBox="0 0 880 560" aria-hidden="true">
               <defs>
                 <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
@@ -533,233 +381,92 @@
             <span class="car-visual__hint">点击车身部位 · 跳到对应章节</span>
           </div>
         </div>
-
-        <div class="showcase__body">
-          <div class="showcase__index">02 — 研究项目 + 系统</div>
-          <a class="showcase__title" href="projects/nev-policy.html">新能源汽车消费政策评估与福利核算</a>
-          <p class="showcase__en">Policy Effects and Welfare Accounting for New Energy Vehicle Consumption</p>
-          <p class="showcase__desc">
-            以 2021—2024 年 TOP50 热销车型的 48 个月面板为底，用双向固定效应、双重差分与事件研究
-            识别补贴退出和购置税上限的影响，再按同级别同价格带做反事实匹配，把销量换算成财政成本、
-            碳减排与用户节约。
-          </p>
-
-          <div class="showcase__metrics">
-            <div class="sc-metric">
-              <div class="sc-metric__value">2122.98<small style="font-size:.6em;color:var(--muted)"> 亿元</small></div>
-              <div class="sc-metric__label">四年财政成本</div>
-            </div>
-            <div class="sc-metric">
-              <div class="sc-metric__value">1174.02<small style="font-size:.6em;color:var(--muted)"> 万吨</small></div>
-              <div class="sc-metric__label">使用阶段减排</div>
-            </div>
-            <div class="sc-metric">
-              <div class="sc-metric__value">18082.94<small style="font-size:.6em;color:var(--muted)"> 元/吨</small></div>
-              <div class="sc-metric__label">每吨减排成本</div>
+            <div class="excerpt">
+              <h3 id="mobility-title">新能源汽车消费政策评估与福利核算</h3>
+              <p>基于 2021 至 2024 年的热销车型，比较补贴退出和购置税上限调整前后的销量。为新能源车匹配同级别、同价格带的燃油车或混动车，估算使用阶段的减排和财政成本。下方为基准情景的估算。</p>
+              <dl class="metrics"><div><dt>观察期</dt><dd>48 个月</dd></div><div><dt>购置税减免</dt><dd>2,122.98 亿元</dd></div><div><dt>使用阶段减排</dt><dd>1,174.02 万吨</dd></div></dl>
+              <div class="links"><a class="button primary" href="projects/nev-policy.html">查看政策研究 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a><a href="assets/docs/NEV_Policy_Welfare_Report.pdf">研究报告 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a><a href="demo/forecast.html">销量预测 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a></div>
             </div>
           </div>
-
-          <div class="showcase__foot">
-            <div class="tags">
-              <span class="tag">面板计量</span>
-              <span class="tag">反事实模拟</span>
-              <span class="tag">福利核算</span>
-              <span class="tag">静态 Web</span>
-            </div>
-            <a class="showcase__link" href="projects/nev-policy.html">
-              查看项目
-              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-          </div>
-        </div>
+        </dialog>
       </article>
     </div>
   </section>
 
-  <!-- ====================================================================
-       方法
-       ==================================================================== -->
-  <section class="section" id="approach">
-    <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <div class="kicker">Approach / 方法与工具</div>
-          <h2 class="h2">从口径到结论的四段工作</h2>
-        </div>
-        <p class="section-head__note">
-          数据治理、识别设计、模型实现与产品化，是一条链上的四段。任何一段含糊，结论都不可复核。
-        </p>
+  <section class="shell section" id="approach" aria-labelledby="how-title">
+    <div class="heading"><h2 id="how-title">方法与技能 <small>Methods &amp; Tools</small></h2></div>
+    <div class="practice" id="skills">
+      <div>
+        <details open>
+          <summary><span>01</span>数据清洗与质量核验 <svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>在年报里，同一个数字可能以元、千元或万元出现。我保留原始单位、报告年份和 PDF 页码，再统一换算，让每条异常都能追溯到原表。</p>
+          <a href="projects/folio/index.html#case">查看跨行漏抽案例 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        </details>
+        <details>
+          <summary><span>02</span>大模型评测 <svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>把模型输出和参考值逐个字段对照，分别记录金额、报告期和页码的差异。模型漏掉的字段也计入总数，人工修订单独留痕。</p>
+          <a href="projects/folio/index.html#scores">查看逐项评测 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        </details>
+        <details>
+          <summary><span>03</span>预测建模与误差分析 <svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>先按物理电池划分训练集与测试集，避免同一块电池出现在两边。固定输入和模型结构，比较三种估计方法，再看每块电池的表现。</p>
+          <a href="projects/gaussian-kan.html#results">查看电池实验 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        </details>
+        <details>
+          <summary><span>04</span>政策评估与反事实分析 <svg class="i i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>用双向固定效应、双重差分和事件研究分析政策调整前后的变化，再按月份、级别与价格匹配车型，估算不同购车选择产生的成本和排放。</p>
+          <a href="projects/nev-policy.html#method">查看政策研究设计 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        </details>
       </div>
-
-      <div class="approach reveal">
-        <div class="approach__row">
-          <div class="approach__num">01</div>
-          <div class="approach__title">识别与归因<span>Identify</span></div>
-          <p class="approach__desc">双向固定效应、双重差分与事件研究：把政策节点前后的相对变化，与市场自身的增长分开。</p>
-        </div>
-        <div class="approach__row">
-          <div class="approach__num">02</div>
-          <div class="approach__title">反事实与核算<span>Counterfactual</span></div>
-          <p class="approach__desc">按同月份、同级别、同价格带匹配燃油或油混车型，把销量折成财政成本、减排量与用户使用成本。</p>
-        </div>
-        <div class="approach__row">
-          <div class="approach__num">03</div>
-          <div class="approach__title">可解释建模<span>Model</span></div>
-          <p class="approach__desc">Gaussian 基展开、轻量 KAN 与变量投影；用逐电池、逐配置的评价检验平均收益与局部退化。</p>
-        </div>
-        <div class="approach__row">
-          <div class="approach__num">04</div>
-          <div class="approach__title">交付与复现<span>Ship</span></div>
-          <p class="approach__desc">静态网页与 Streamlit 复现版：资源本地化、离线可跑、可直接部署到对象存储或内网。</p>
-        </div>
-      </div>
+      <dl>
+        <div><dt>数据处理</dt><dd>Python, SQL, pandas, NumPy, SQLite</dd></div>
+        <div><dt>机器学习</dt><dd>PyTorch, Gaussian-KAN, 梯度提升树</dd></div>
+        <div><dt>统计分析</dt><dd>面板回归、双重差分、事件研究</dd></div>
+        <div><dt>应用开发</dt><dd>JavaScript, HTML, CSS, Streamlit, Git</dd></div>
+        <div><dt>可视化</dt><dd>Matplotlib, SVG, 交互式图表</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- ====================================================================
-       技能
-       ==================================================================== -->
-  <section class="section" id="skills">
-    <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <div class="kicker">Toolkit / 技能</div>
-          <h2 class="h2">用过、并且交付过的东西</h2>
-        </div>
-        <p class="section-head__note">只列在项目里真正用到的部分；需要时再学新的。</p>
+  <section id="about" class="shell section" aria-labelledby="about-title">
+    <div class="heading"><h2 id="about-title">关于我 <small>About Me</small></h2></div>
+    <div class="person">
+      <div class="story">
+        <p>我做应用统计和机器学习研究，也把研究里用到的工具做成网页。</p>
+        <p>阳光电源的年报把一笔 110 多亿元的净利润排成了两行。最初的提取规则漏掉了这个数字。做 Folio 时我发现，只看准确率很难知道问题出在哪里。于是我给每个数字加了原文定位，点一下就能看到整行数据。</p>
+        <p>无论是读年报还是做预测，我都希望读者能顺着结果找到证据，自己判断结论是否可靠。</p>
       </div>
-
-      <div class="skills reveal">
-        <div class="skills__label">编程</div>
-        <div class="skills__row">
-          <span class="chip">Python</span>
-          <span class="chip">SQLite</span>
-          <span class="chip">PyTorch</span>
-          <span class="chip">NumPy</span>
-          <span class="chip">pandas</span>
-          <span class="chip">Matplotlib</span>
-          <span class="chip">HTML / CSS</span>
-          <span class="chip">JavaScript</span>
-          <span class="chip">Git</span>
-        </div>
-
-        <div class="skills__label">方法</div>
-        <div class="skills__row">
-          <span class="chip">大模型结构化抽取与评测</span>
-          <span class="chip">双向固定效应</span>
-          <span class="chip">双重差分</span>
-          <span class="chip">事件研究</span>
-          <span class="chip">反事实匹配</span>
-          <span class="chip">变量投影</span>
-          <span class="chip">SVD 条件解</span>
-          <span class="chip">逐电池交叉验证</span>
-        </div>
-
-        <div class="skills__label">交付</div>
-        <div class="skills__row">
-          <span class="chip">Streamlit</span>
-          <span class="chip">静态站点</span>
-          <span class="chip">数据可视化</span>
-          <span class="chip">研究报告写作</span>
-        </div>
+      <blockquote><span aria-hidden="true">“</span>把问题问小，<br>把证据做实。</blockquote>
+    </div>
+  </section>
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="shell">
+      <div class="contact-intro">
+        <h2 id="contact-title">联系我 <small>Get in touch</small></h2>
+        <p>欢迎交流项目合作、研究细节和工作机会。</p>
+      </div>
+      <div class="address">
+        <a href="mailto:15517500717@163.com">15517500717@163.com <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        <button id="copyEmail" data-email="15517500717@163.com" aria-live="polite"><svg class="i i-copy" aria-hidden="true"><use href="#copy"/></svg> 复制邮箱</button>
+      </div>
+      <div class="extra">
+        <a href="mailto:15517500717@163.com?subject=%E5%92%A8%E8%AF%A2%20Gaussian-KAN%20%E8%AE%BA%E6%96%87%E5%85%A8%E6%96%87">邮件索取电池研究论文 <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="assets/docs/NEV_Policy_Welfare_Report.pdf">政策研究报告 PDF <svg class="i i-out" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </div>
   </section>
-
-  <!-- ====================================================================
-       关于
-       ==================================================================== -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="about reveal">
-        <div>
-          <div class="kicker">About / 关于</div>
-          <h2 class="h2">把问题问小，<br>把证据做实</h2>
-          <p class="about__quote">结论可以保守，但过程必须可复核。</p>
-        </div>
-
-        <div class="about__body">
-          <p>
-            我喜欢从一个具体的疑问开始。年报上写着「千元」，模型有没有把它当成「元」？同一组电池数据，换一种估计方法，预测会更准吗？一笔购车补贴，到底换来了多少减排和用户节约？
-          </p>
-          <p>
-            我把核对这些问题的过程也放进了作品里。你可以从一条结果回到年报原表，在电池数据集之间比较误差，也可以查看政策评估用到的假设。
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====================================================================
-       联系
-       ==================================================================== -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="contact-v2 reveal">
-        <div class="kicker">Contact / 联系</div>
-
-        <h2 class="h2" style="margin-bottom:14px">聊聊研究、数据或系统</h2>
-        <p style="color:var(--muted);font-size:.94rem;line-height:1.95;max-width:40em">
-          简历、论文全文（投递中）、研究报告与系统演示都可以通过邮件获取。也欢迎就电池健康预测、
-          政策评估或数据系统设计交流。
-        </p>
-
-        <div class="contact-v2__email-row">
-          <a class="contact-v2__email" href="mailto:15517500717@163.com">15517500717@163.com</a>
-          <button class="copy-btn" type="button" id="copyEmail" data-email="15517500717@163.com" aria-live="polite">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5v-2a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2"/></svg>
-            复制邮箱
-          </button>
-        </div>
-
-        <div class="contact-v2__links">
-          <a href="mailto:15517500717@163.com">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="4.5" width="11" height="7"/><path d="m2.5 5 5.5 4 5.5-4"/></svg>
-            写信给我
-          </a>
-          <a href="mailto:15517500717@163.com?subject=%E5%92%A8%E8%AF%A2%20Gaussian-KAN%20%E8%AE%BA%E6%96%87%E5%85%A8%E6%96%87">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2.5h5l3 3v8H4z"/><path d="M9 2.5v3h3"/></svg>
-            论文全文（投递中，可邮件索取）
-          </a>
-          <a href="assets/docs/NEV_Policy_Welfare_Report.pdf" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v7M5.5 7.5 8 10l2.5-2.5M3.5 12.5h9"/></svg>
-            研究报告（PDF）
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
 </main>
-
-<footer class="site-footer">
-  <div class="container site-footer__inner">
-    <div>
-      <div style="font-weight:600;color:var(--ink);font-size:.92rem">刘问鼎</div>
-      <div style="margin-top:4px">© <span id="year">2026</span> · 能源、政策与数据研究</div>
-    </div>
-    <nav class="footer-nav" aria-label="页脚导航">
-      <a href="#work">项目</a>
-      <a href="#approach">方法</a>
-      <a href="#about">关于</a>
-      <a href="#contact">联系</a>
-    </nav>
-    <a class="to-top" href="#main">
-      回到顶部
-      <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg>
-    </a>
-  </div>
+<footer>
+  <div class="shell"><span>© <span id="year">2026</span> 刘问鼎</span><a href="#main">回到顶部 <svg class="i i-down" aria-hidden="true"><use href="#down"/></svg></a></div>
 </footer>
-
-<script src="assets/js/main.js" defer></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "刘问鼎",
-  "email": "15517500717@163.com",
-  "description": "能源、政策与数据研究：电池容量保持率预测与新能源汽车消费政策评估。",
-  "knowsAbout": ["Machine Learning", "Battery Health Forecasting", "Policy Evaluation", "Econometrics", "Data Visualization"]
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"刘问鼎",
+  "email":"15517500717@163.com",
+  "description":"关注 AI 应用、数据分析与统计建模。",
+  "knowsAbout":["LLM Evaluation","Machine Learning","Battery Health Forecasting","Policy Evaluation","Econometrics","Data Visualization"]
 }
 </script>
 </body>
