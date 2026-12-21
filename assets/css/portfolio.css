@@ -466,6 +466,8 @@ dialog::backdrop{background:#070e2273;backdrop-filter:blur(6px)}
 .dialog-top button:hover{color:var(--accent)}
 .sheet{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:36px;padding:10px 32px 36px}
 .sheet>div{min-width:0}
+.excerpt h3{text-wrap:balance}
+.case-crop{background:#e3ede9}
 .excerpt p{font-size:14px}
 .excerpt .links{font-size:14px;margin-top:24px;gap:21px}
 .excerpt .links a{gap:6px}
